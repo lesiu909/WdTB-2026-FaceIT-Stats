@@ -22,6 +22,10 @@ VALUES ('test1', 1500, 7, 'PL', 120, 2, 'MIRAGE',
        ('test3', 950, 4, 'DE', 45, 0, 'DUST2',
         'ANCIENT', 3);
 
+
+-- do zmiany regiony wyżej, do zastanowienia w jaki sposób to zmienić (np zamiast krajów EU np EU_CENTRAL itp)
+
+
 -- 2. Historia meczów
 INSERT INTO match_history (match_id, game_map, score, rounds, won, duration_minutes, server_region, played_at)
 VALUES ('test-match-001', 'MIRAGE', '13:9', 22, TRUE, 36,
